@@ -20,3 +20,11 @@ html {
 body {
   margin-bottom: 60px;
 }
+
+.nav-link.dropdown-toggle {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.nav-link.dropdown-toggle:hover {
+  color: rgba(255, 255, 255, 0.75);
+}
