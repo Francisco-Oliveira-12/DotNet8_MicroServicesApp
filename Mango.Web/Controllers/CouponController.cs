@@ -20,7 +20,7 @@ namespace Mango.Web.Controllers
 
             ResponseDto? response = await _couponService.GetAllCouponsAsync();
 
-            if (response != null && response.IsSucess)
+            if (response != null && response.IsSuccess)
             {
                 list = JsonConvert.DeserializeObject<List<CouponDto>>(response.Result.ToString());
             }
@@ -44,7 +44,7 @@ namespace Mango.Web.Controllers
             {
                 ResponseDto? response = await _couponService.CreateCouponsAsync(model);
 
-                if (response != null && response.IsSucess)
+                if (response != null && response.IsSuccess)
                 {
                     TempData["success"] = "Coupon created successfully.";
                     return RedirectToAction(nameof(CouponIndex));
@@ -61,7 +61,7 @@ namespace Mango.Web.Controllers
         {
             ResponseDto? response = await _couponService.GetCouponByIdAsync(couponId);
 
-            if (response != null && response.IsSucess)
+            if (response != null && response.IsSuccess)
             {
                 CouponDto? model = JsonConvert.DeserializeObject<CouponDto>(response.Result.ToString());
                 return View(model);
@@ -80,7 +80,7 @@ namespace Mango.Web.Controllers
             //Delete
             ResponseDto? response = await _couponService.DeleteCouponsAsync(couponDto.CouponId);
 
-            if (response != null && response.IsSucess)
+            if (response != null && response.IsSuccess)
             {
                 //Redirect to index
                 TempData["success"] = "Coupon deleted successfully.";

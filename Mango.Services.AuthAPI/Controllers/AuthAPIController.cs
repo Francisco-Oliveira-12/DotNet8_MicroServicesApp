@@ -24,7 +24,7 @@ namespace Mango.Services.AuthAPI.Controllers
             var errorMessage = await _authService.Register(model);
             if (!string.IsNullOrEmpty(errorMessage))
             {
-                _response.IsSucess = false;
+                _response.IsSuccess = false;
                 _response.Message = errorMessage;
                 return BadRequest(_response);
             }
@@ -37,7 +37,7 @@ namespace Mango.Services.AuthAPI.Controllers
             var loginResponse = await _authService.Login(model);
             if (loginResponse.User == null)
             {
-                _response.IsSucess = false;
+                _response.IsSuccess = false;
                 _response.Message = "Username or password is incorrect";
                 return BadRequest(_response);
             }
@@ -52,7 +52,7 @@ namespace Mango.Services.AuthAPI.Controllers
             var assignRoleSucessful = await _authService.AssignRole(model.Email, model.Role.ToUpper());
             if (!assignRoleSucessful)
             {
-                _response.IsSucess = false;
+                _response.IsSuccess = false;
                 _response.Message = "Error encountered";
                 return BadRequest(_response);
             }
