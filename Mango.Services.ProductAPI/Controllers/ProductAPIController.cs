@@ -10,7 +10,6 @@ namespace Mango.Services.ProductAPI.Controllers
 {
     [Route("api/Product")]
     [ApiController]
-    [Authorize]
     public class ProductAPIController : ControllerBase
     {
         private readonly AppDbContext _db;
