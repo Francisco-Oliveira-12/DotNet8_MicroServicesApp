@@ -1,7 +1,8 @@
-﻿using Mango.Web.Utility;
+﻿using Mango.Web.Service.IService;
+using Mango.Web.Utility;
 using Newtonsoft.Json.Linq;
 
-namespace Mango.Web.Service.IService
+namespace Mango.Web.Service
 {
     public class TokenProvider : ITokenProvider
     {
