@@ -3,7 +3,9 @@
     <Project Path="Mango.Web/Mango.Web.csproj" Id="fc6c9e14-42b8-4098-b62e-b876ed9ef61f" />
   </Folder>
   <Folder Name="/Gateway/" />
-  <Folder Name="/Integration/" />
+  <Folder Name="/Integration/">
+    <Project Path="Mango.MessagesBus/Mango.MessagesBus.csproj" Id="61980cfc-6f63-4918-885c-855fb92e83e0" />
+  </Folder>
   <Folder Name="/Services/">
     <Project Path="Mango.Services.AuthAPI/Mango.Services.AuthAPI.csproj" Id="69c80781-7133-45af-b058-12b6db756c0a" />
     <Project Path="Mango.Services.CouponAPI/Mango.Services.CouponAPI.csproj" Id="d8a99ee2-527d-44dc-986d-343b46ea183a" />
