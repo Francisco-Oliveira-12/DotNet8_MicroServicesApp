@@ -1,8 +1,7 @@
-﻿using Mango.Web.Models;
-using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace Mango.Web.Model
+namespace Mango.Web.Models
 {
     public class CartDetailsDto
     {
