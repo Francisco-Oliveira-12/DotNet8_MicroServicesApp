@@ -39,6 +39,16 @@ namespace Mango.Services.EmailAPI.Services
             await LogAndEmail(message.ToString(), cartDto.CartHeader.Email);
         }
 
+        public async Task RegisterUserEmailAndLog(string emailAddress)
+        {
+            StringBuilder message = new();
+
+            message.AppendLine("<br/>New user registered: ");
+            message.Append(emailAddress);
+
+            await LogAndEmail(message.ToString(), "admin@gmail.com");
+        }
+
         private async Task<bool> LogAndEmail(string message, string email)
         {
             try
