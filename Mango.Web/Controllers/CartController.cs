@@ -48,7 +48,7 @@ namespace Mango.Web.Controllers
                 //get stripe session and redirect to stripe to place order
             }
 
-            return View();
+            return View(cart);
         }
 
         public async Task<IActionResult> Remove(int cartDetailsId)
