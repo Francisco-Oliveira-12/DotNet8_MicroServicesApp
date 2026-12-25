@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace Mango.Services.Mango.Web.Models.Dto
+namespace Mango.Web.Models
 {
     public class LoginRequestDto
     {
